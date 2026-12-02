@@ -1,4 +1,4 @@
-package com.projeto.aulas.Listas.Lista_Classes.Q2;
+package Lista_Classes.Q2;
 
 public class Data {
     

@@ -1,4 +1,6 @@
-package com.projeto.aulas.Listas.Lista_Classes.Q2.Q3;
+package Lista_Classes.Q2.Q3;
+
+import Lista_Classes.Q2.Data;
 
 public class Main {
     public static void main(String[] args) {

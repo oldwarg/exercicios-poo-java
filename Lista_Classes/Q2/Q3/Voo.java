@@ -1,6 +1,6 @@
-package com.projeto.aulas.Listas.Lista_Classes.Q2.Q3;
+package Lista_Classes.Q2.Q3;
 
-import com.projeto.aulas.Listas.Lista_Classes.Q2.Data;
+import Lista_Classes.Q2.Data;
 
 public class Voo {
     

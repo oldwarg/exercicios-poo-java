@@ -1,3 +1,5 @@
+package Lista_Classes.Q4;
+
 public class Main {
     public static void main(String[] args) {
         Gabarito gab = new Gabarito();

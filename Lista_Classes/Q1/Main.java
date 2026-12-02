@@ -1,4 +1,4 @@
-package com.projeto.aulas.Listas.Lista_Classes.Q1;
+package Lista_Classes.Q1;
 
 public class Main {
     public static void main(String[] args) {

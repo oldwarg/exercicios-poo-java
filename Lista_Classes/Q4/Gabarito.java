@@ -1,4 +1,4 @@
-package com.projeto.aulas.Listas.Lista_Classes.Q4;
+package Lista_Classes.Q4;
 
 public class Gabarito {
     public char respostaQuestao(int numeroQuestao){
