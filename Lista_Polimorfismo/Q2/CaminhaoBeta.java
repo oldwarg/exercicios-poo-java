@@ -23,8 +23,8 @@ public class CaminhaoBeta extends Caminhao {
         }
 
         if(flag && qtdAtual < pluviometros.length){
-            qtdAtual++;
             this.pluviometros[qtdAtual] = p;
+            qtdAtual++;
         }
     }
 }
